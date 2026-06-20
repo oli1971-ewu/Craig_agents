@@ -1,0 +1,16 @@
+# Run alongside people-orbit-ai-backend:
+#   docker compose -f docker-compose.agents.yml up -d --build
+services:
+  agents:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./uploads:/app/uploads
+      - ./data:/app/data
+      - ./CVs:/app/CVs
+      - ./hr_agent/Docs:/app/hr_agent/Docs

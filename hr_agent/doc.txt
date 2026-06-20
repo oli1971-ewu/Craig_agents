@@ -1,0 +1,9 @@
+Design exact LangGraph graph for TA/RA
+
+Define MCP schemas for HR tools
+
+Build agent-to-agent protocol spec
+
+Add failure learning loop
+
+Define KPIs for autonomy
